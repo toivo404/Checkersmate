@@ -201,7 +201,4 @@ All tests pass = ✓ Everything works!
 - **[TTT_AI_GUIDE.md](TTT_AI_GUIDE.md)** - How to play Tic-Tac-Toe vs AI
 - **[POKER_AI_RESULTS.md](POKER_AI_RESULTS.md)** - AI performance analysis
 
-## License
-
-Educational/research project. See code for details.
 
