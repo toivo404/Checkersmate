@@ -1,0 +1,24 @@
+# Build outputs
+bin/
+obj/
+*.obj
+*.exe
+*.pdb
+*.ilk
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sln.docstates
+*.vcxproj.filters
+*.vcxproj.user
+
+# Logs and temporary files
+*.log
+test_game.log
+poker_test*.log
+
+# OS files
+Thumbs.db
+.DS_Store
