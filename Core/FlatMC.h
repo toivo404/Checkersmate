@@ -10,7 +10,7 @@ struct FlatMC {
         using MoveBuffer = typename Rules::MoveBuffer;
         MoveBuffer moves;
         rules.generate_moves(rootState, perspective, moves);
-        if (moves.size == 0) return Move{-1};
+        if (moves.size == 0) return Move();
         Rng rng_local = rng;
         int bestIndex = 0;
         double bestAvg = -std::numeric_limits<double>::infinity();
